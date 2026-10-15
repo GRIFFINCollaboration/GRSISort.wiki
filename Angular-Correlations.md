@@ -123,7 +123,7 @@ Finally it is possible to set the parameters (with limits or fixed) for the back
 |Background.Quadratic(.Low/.High) | floating point number | value, lower, and upper limit for the quadratic factor in the global background of the fit |
 |Background.Xoffset(.Low/.High) | floating point number | value, lower, and upper limit for the offset in x used in the global background of the fit |
 
-If specific data points should be excluded, the user setting “ExcludedAngles” can be used, which takes a vector of floating point numbers (angles to be excluded). Each angle listed in this vector will be completely excluded, i.e. we won’t even create the projections for this angle.
+If specific data points should be excluded, the user setting “ExcludedAngles” can be used, which takes a vector of floating point numbers (angles to be excluded). Each angle listed in this vector will be completely excluded, i.e. we won’t even create the projections for this angle. For example, if I want to exclude the angle 86.868, I will use: ExcludedAngles:  86.868, .
 
 The created angular distributions can be compared to simulated angular distributions.
 To do so, the user has to provided the path to a .root file via the `theory` flag or the “Theory” user setting.
