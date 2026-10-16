@@ -135,8 +135,8 @@ If these are provided, the following parameters are being used:
 |TwoJ.Low        | comma separated integers | two times J for the lowest state involved in the cascade, this has to be a vector, even if it has only one entry that entry must be followed by a comma |
 |TwoJ.Middle     | comma separated integers | two times J for the middle state involved in the cascade, this has to be a vector, even if it has only one entry that entry must be followed by a comma |
 |TwoJ.High       | comma separated integers | two times J for the highest state involved in the cascade, this has to be a vector, even if it has only one entry that entry must be followed by a comma |
-|MixingAngle.1   | floating point number | the mixing angle of the high -> middle transition as atan(&delta;) (range -&pi;/2; to &pi;/2) |
-|MixingAngle.2   | floating point number | the mixing angle of the middle -> low transition as atan(&delta;) (range -&pi;/2 to &pi;/2) |
+|MixingAngleHighToMid  | floating point number | the mixing angle of the high -> middle transition as atan(&delta;) (range -&pi;/2; to &pi;/2) |
+|MixingAngleMidToLow  | floating point number | the mixing angle of the middle -> low transition as atan(&delta;) (range -&pi;/2 to &pi;/2) |
 |ConfidenceLevel | positive floating point number | the value for the 99% confidence level that the reduced &chi;<sup>2</sup> is smaller than this (depends on the degrees of freedom) |
 
 The output of the program is written to a file called “AngularCorrelations.root”, which can be changed using the user setting “Output” or the command line flag `--output` (takes a string).
