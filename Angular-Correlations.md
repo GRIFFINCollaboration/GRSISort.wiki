@@ -83,9 +83,9 @@ Parameters that control how the peaks of interest are fitted in the projections 
 
 | Parameter name | possible values | comments |
 |----------------|-----------------|----------|
-|Peak.Low| positive floating point number | the low edge of the fit range in the projections, can be overwritten by the `peak-low` flag |
-|Peak.High| positive floating point number | the high edge of the fit range in the projections, can be overwritten by the `peak-high` flag |
 |Peak.Position   | positive floating point number | the position of the peak to be fitted in the projections, can be overwritten by the `peak-pos` flag |
+|FitRange.Low| positive floating point number | the low edge of the fit range in the projections, can be overwritten by the `peak-low` flag |
+|FitRange.High| positive floating point number | the high edge of the fit range in the projections, can be overwritten by the `peak-high` flag |
 
 If needed the parameters of the `TRWPeak` can be limited (or fixed) using these settings:
 
@@ -95,13 +95,13 @@ If needed the parameters of the `TRWPeak` can be limited (or fixed) using these 
 |Peak.Parameter.N.Low | floating point number | lower limit for Nth parameter of the peak, if this is the same as the upper limit, the parameter is fixed to this value |
 |Peak.Parameter.N.High| floating point number | upper limit for Nth parameter of the peak, if this is the same as the lower limit, the parameter is fixed to this value |
 
+**Important: if no limits are provided for the peak position (parameter #1) the peak position will be fixed to the value given!**
+
 If there are other peaks close to the peak of interest in the projection, one can add as many background peaks as wanted (and limit/fix the parameters for these peaks) using the settings below. These background peaks are included in the fit of the projection (within the fit range defined with the parameters above), but their areas are ignored for the calculation of the angular distributions. The “Background.Peak.N.Low” and “Background.Peak.N.High” parameters can be used to limit the position of the Nth background peak. These should be used instead of using parameter #1 (the centroid of the peak), as these parameter limits apply to all background peaks, not just the Nth peak.
 
 | Parameter name | possible values | comments |
 |----------------|-----------------|----------|
 |Background.Peak.N.Position | positive floating point number | positions of background peaks that are included in the fit of the projection but whose areas are ignored, N is the index starting at 1 |
-|Background.Peak.N.Low | positive floating point number | the lower limit for the peak position parameter for background peak N, N is the index starting at 1 |
-|Background.Peak.N.High | positive floating point number | the upper limit for the peak position parameter for background peak N, N is the index starting at 1 |
 |Background.Peak.Parameter.N | floating point number | initial value for Nth parameter of the background peak(s), this value is only used if the limits are also set |
 |Background.Peak.Parameter.N.Low | floating point number | lower limit for Nth parameter of the background peak(s), if this is the same as the upper limit, the parameter is fixed to this value |
 |Background.Peak.Parameter.N.High| floating point number | upper limit for Nth parameter of the background peak(s), if this is the same as the lower limit, the parameter is fixed to this value |
@@ -110,9 +110,11 @@ If the peak fitted in the projection is very close in energy to the gate itself,
 
 | Parameter name | possible values | comments |
 |----------------|-----------------|----------|
-|Mixed.Background.Peak.Position | positive floating point number | position of background peak that is included only in the fit of the mixed event projection but whose area is ignored |
-|Mixed.Background.Peak.Low | positive floating point number | the lower limit for the peak position parameter for mixed event background peak |
-|Mixed.Background.Peak.High | positive floating point number | the upper limit for the peak position parameter for mixed event background peak |
+|Mixed.Peak.Position | positive floating point number | position of background peak that is included only in the fit of the mixed event projection but whose area is ignored |
+|Mixed.Peak.Parameter.N | floating point number | initial value for Nth parameter of the mixed event background peak, this value is only used if the limits are also set |
+|Mixed.Peak.Parameter.N.Low | floating point number | lower limit for Nth parameter of the mixed event background peak, if this is the same as the upper limit, the parameter is fixed to this value |
+|Mixed.Peak.Parameter.N.High| floating point number | upper limit for Nth parameter of the mixed event background peak, if this is the same as the lower limit, the parameter is fixed to this value |
+
 
 Finally it is possible to set the parameters (with limits or fixed) for the background function of the fit using these user settings:
 
