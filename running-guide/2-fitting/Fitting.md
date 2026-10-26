@@ -9,10 +9,10 @@ As part of the GRSISort analysis package, there are a number of classes and meth
 * GPeak: Used to fit peaks with a gaussian + skewed gaussian and a background of a step function + constant. This class is used when the 'f' key is used on a GCanvas (see [Canvas Hotkeys](Interactive-Analysis)).
 * TPeak: Used to fit peaks with a gaussian + skewed gaussian. This class is used when the 'F' key is used on a GCanvas (see [Canvas Hotkeys](Interactive-Analysis)).
 * TPeakFitter: This is a versatile class than can fit any number of peaks of different shapes plus a global background (by default a quadratic polynomial). Each peak has to be added individually and can be one of the classes derived from TSinglePeak:
-  * [TGauss](tgauss) - a simple gaussian.
-  * [TRWPeak](trwpeak) - a radware like peak.
-  * [TABPeak](tabpeak) - an addback peak with two different gaussians for single hits and double hits.
-  * [TAB3Peak](tab3peak) - an addback peak with three different gaussians for up to three hits.
+  * [TGauss](#tgauss) - a simple gaussian.
+  * [TRWPeak](#trwpeak) - a radware like peak.
+  * [TABPeak](#tabpeak) - an addback peak with two different gaussians for single hits and double hits.
+  * [TAB3Peak](#tab3peak) - an addback peak with three different gaussians for up to three hits.
 
 Below is a comparions of different fits of a standard photopeak with or without including a skewed gaussian:
 
