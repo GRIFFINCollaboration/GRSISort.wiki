@@ -80,7 +80,7 @@ Parameters that control how the peaks of interest are fitted in the projections 
 |FitRange.Low| positive FPN | the low edge of the fit range in the projections, can be overwritten by the `peak-low` flag |
 |FitRange.High| positive FPN | the high edge of the fit range in the projections, can be overwritten by the `peak-high` flag |
 
-If needed the parameters of the [TRWPeak](Fitting.md#trwpeak) can be limited (or fixed) using these settings:
+If needed the parameters of the [TRWPeak](./running-guide/2-fitting/Fitting.md#trwpeak) can be limited (or fixed) using these settings:
 
 | Parameter name | possible values | comments |
 |----------------|-----------------|----------|
